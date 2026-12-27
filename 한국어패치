@@ -1,0 +1,190 @@
+{
+  "PlayerData": [
+    {
+      "ID": 0,
+      "Forename": "승리",
+      "Surname": "최",
+      "ImageURL": "https://raw.githubusercontent.com/choibumsoon83-rgb/sm/main/seungri.png"
+    },
+    {
+      "ID": 1,
+      "Forename": "주드",
+      "Surname": "벨링엄"
+    },
+    {
+      "ID": 2,
+      "Forename": "킬리안",
+      "Surname": "음바페"
+    },
+    {
+      "ID": 3,
+      "Forename": "엘링",
+      "Surname": "홀란드"
+    },
+    {
+      "ID": 4,
+      "Forename": "라민",
+      "Surname": "야말"
+    },
+    {
+      "ID": 5,
+      "Forename": "비니시우스",
+      "Surname": "주니오르"
+    },
+    {
+      "ID": 6,
+      "Forename": "부카요",
+      "Surname": "사카"
+    },
+    {
+      "ID": 7,
+      "Forename": "콜",
+      "Surname": "팔머"
+    },
+    {
+      "ID": 8,
+      "Forename": "마르틴",
+      "Surname": "외데고르"
+    },
+    {
+      "ID": 9,
+      "Forename": "손",
+      "Surname": "흥민"
+    },
+    {
+      "ID": 10,
+      "Forename": "이",
+      "Surname": "강인"
+    }
+  ],
+  "ClubData": [
+    {
+      "ID": 1,
+      "Name": "아스널 FC",
+      "ShortName": "아스널"
+    },
+    {
+      "ID": 2,
+      "Name": "맨체스터 유나이티드",
+      "ShortName": "맨유"
+    },
+    {
+      "ID": 3,
+      "Name": "맨체스터 시티",
+      "ShortName": "맨시티"
+    },
+    {
+      "ID": 4,
+      "Name": "리버풀 FC",
+      "ShortName": "리버풀"
+    },
+    {
+      "ID": 5,
+      "Name": "첼시 FC",
+      "ShortName": "첼시"
+    },
+    {
+      "ID": 6,
+      "Name": "토트넘 홋스퍼",
+      "ShortName": "토트넘"
+    },
+    {
+      "ID": 7,
+      "Name": "레알 마드리드",
+      "ShortName": "레알"
+    },
+    {
+      "ID": 8,
+      "Name": "FC 바르셀로나",
+      "ShortName": "바르샤"
+    },
+    {
+      "ID": 9,
+      "Name": "파리 생제르맹",
+      "ShortName": "PSG"
+    },
+    {
+      "ID": 10,
+      "Name": "바이에른 뮌헨",
+      "ShortName": "뮌헨"
+    }
+  ],
+  "LeagueData": [
+    {
+      "ID": 28,
+      "Name": "프리미어리그"
+    },
+    {
+      "ID": 29,
+      "Name": "라리가"
+    },
+    {
+      "ID": 30,
+      "Name": "세리에 A"
+    },
+    {
+      "ID": 31,
+      "Name": "분데스리가"
+    },
+    {
+      "ID": 32,
+      "Name": "리그 1"
+    },
+    {
+      "ID": 33,
+      "Name": "K리그 1"
+    }
+  ],
+  "CupData": [
+    {
+      "ID": 2,
+      "Name": "UEFA 챔피언스리그"
+    },
+    {
+      "ID": 3,
+      "Name": "FA컵"
+    },
+    {
+      "ID": 4,
+      "Name": "UEFA 유로파리그"
+    },
+    {
+      "ID": 5,
+      "Name": "카라바오컵"
+    },
+    {
+      "ID": 6,
+      "Name": "코파 델 레이"
+    }
+  ],
+  "StadiumData": [
+    {
+      "ID": 1,
+      "Name": "에미레이트 스타디움"
+    },
+    {
+      "ID": 2,
+      "Name": "올드 트래포드"
+    },
+    {
+      "ID": 3,
+      "Name": "에티하드 스타디움"
+    },
+    {
+      "ID": 4,
+      "Name": "안필드"
+    },
+    {
+      "ID": 5,
+      "Name": "스탬포드 브리지"
+    },
+    {
+      "ID": 6,
+      "Name": "산티아고 베르나베우"
+    },
+    {
+      "ID": 7,
+      "Name": "스포티파이 캄프 누"
+    }
+  ]
+}
